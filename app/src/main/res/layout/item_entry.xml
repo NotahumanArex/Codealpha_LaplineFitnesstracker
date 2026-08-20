@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_input"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp">
+
+    <View
+        android:id="@+id/entryDot"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:background="@drawable/dot"
+        android:layout_marginEnd="12dp" />
+
+    <TextView
+        android:id="@+id/entryName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        tools:text="Running" />
+
+    <TextView
+        android:id="@+id/entryMeta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:textColor="@color/muted"
+        android:textSize="12sp"
+        android:layout_marginEnd="8dp"
+        tools:text="30min · 250kcal" />
+
+    <ImageButton
+        android:id="@+id/entryDelete"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/delete"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        app:tint="@color/muted" />
+
+</LinearLayout>

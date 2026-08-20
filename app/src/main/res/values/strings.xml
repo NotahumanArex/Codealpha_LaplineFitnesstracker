@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lapline</string>
+    <string name="delete">Delete entry</string>
+    <string name="add_entry">Add entry</string>
+    <string name="edit_goals">Edit goals</string>
+    <string name="today">Today</string>
+    <string name="this_week">This week</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="type">Type</string>
+    <string name="duration_min">Duration (min)</string>
+    <string name="calories_kcal">Calories (kcal)</string>
+    <string name="steps">Steps</string>
+    <string name="daily_steps_goal">Daily steps goal</string>
+    <string name="daily_calories_goal">Daily calories goal</string>
+    <string name="daily_minutes_goal">Daily minutes goal</string>
+    <string name="no_entries_yet">No entries yet — tap + to log your first activity</string>
+</resources>
